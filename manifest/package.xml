@@ -3,6 +3,7 @@
 <types>
     <members>Language_Course__c</members>
     <members>Language_Course_Instructor__c</members>
+    <members>Language_Course_Credit__c</members>
     <name>CustomObject</name>
 </types>
 <types>
